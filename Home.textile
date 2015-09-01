@@ -4,5 +4,5 @@ How to seed a file if you have a model that uses Paperclip:
 I created a directory called 'simages' with the files to seed, though it could be anywhere (public/images, test/fixtures etc.). Then it's just:
 
 <pre><code>
-  s.logo = File.new("#{RAILS_ROOT}/simages/logo.jpg")
+  s.logo = File.new("#{Rails.root}/simages/logo.jpg")
 </pre></code>
